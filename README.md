@@ -40,6 +40,7 @@ The package is written in R only. No compiler is needed.
 | 17 | Developing an Interactive Shiny App | `run_app("geyser")`, `run_app("knn-explorer")` |
 | 18 | Object Oriented Programming in R | `knnreg()` with `print()`, `summary()`, `predict()`, and `plot()` methods |
 | 19 | Developing an R Package | data sets `law`, `patch`, and `iron`; the tests in `tests/testthat/` |
+| 20 | Jackknife and Jackknife-after-Bootstrap | `jackknife()`, `jack_after_boot()`, `boot_lm()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 

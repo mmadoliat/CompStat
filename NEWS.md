@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.20
+
+* Lecture 20, Jackknife and Jackknife-after-Bootstrap: `jackknife()`, `jack_after_boot()`, `boot_lm()`.
+
 ## CompStat 0.0.19
 
 * Lecture 19, Developing an R Package: data sets `law`, `patch`, and `iron`; the tests in `tests/testthat/`.
