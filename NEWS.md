@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.17
+
+* Lecture 17, Developing an Interactive Shiny App: `run_app("geyser")`, `run_app("knn-explorer")`.
+
 ## CompStat 0.0.16
 
 * Lecture 16, Bootstrap: `boot_se()`, `boot_ci()`, `loocv()`.

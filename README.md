@@ -37,6 +37,7 @@ The package is written in R only. No compiler is needed.
 | 14 | Monte Carlo Methods in Inference | `mc_mse()`, `mc_coverage()` |
 | 15 | More on Monte Carlo Methods <br> Hypothesis Testing and Power | `mc_power()`, `count_five()` |
 | 16 | Bootstrap | `boot_se()`, `boot_ci()`, `loocv()` |
+| 17 | Developing an Interactive Shiny App | `run_app("geyser")`, `run_app("knn-explorer")` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 
