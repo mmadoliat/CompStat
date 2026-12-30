@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.10
+
+* Lecture 10, Visualization: `andrews_curve()`, `plot_andrews()`, `pca_svd()`.
+
 ## CompStat 0.0.9
 
 * Lecture 9, Hierarchical Clustering: `hclust_simple()`, `ch_index()`.

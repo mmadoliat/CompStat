@@ -30,6 +30,7 @@ The package is written in R only. No compiler is needed.
 | 7 | More on Generating RV's | `r_norm_mix()`, `r_mvn()`, `r_sphere()` |
 | 8 | K-means Clustering | `wcss()`, `kmeans_lloyd()` |
 | 9 | Hierarchical Clustering | `hclust_simple()`, `ch_index()` |
+| 10 | Visualization | `andrews_curve()`, `plot_andrews()`, `pca_svd()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 
