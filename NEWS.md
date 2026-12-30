@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.16
+
+* Lecture 16, Bootstrap: `boot_se()`, `boot_ci()`, `loocv()`.
+
 ## CompStat 0.0.15
 
 * Lecture 15, More on Monte Carlo Methods <br> Hypothesis Testing and Power: `mc_power()`, `count_five()`.
