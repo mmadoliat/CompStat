@@ -13,7 +13,7 @@ Teaching implementations of the methods in [MATH 4750 / MSSC 5750 Computational 
 remotes::install_github("mmadoliat/CompStat@main")
 ```
 
-The package is on the branch `main`. The branch `master` of this repository is a different thing: it contains R code that accompanies the textbook, *Statistical Computing with R* by Maria Rizzo. For the package as it was after a certain lecture, install a tag, for example `mmadoliat/CompStat@v0.0.16`.
+The package is on the branch `main`. The branch `master` of this repository is a different thing: it contains R code that accompanies the textbook, *Statistical Computing with R* by Maria Rizzo. For the package as it was after a certain lecture, install the commit of that lecture, for example `mmadoliat/CompStat@4a21d1f` for Lecture 16; the [list of commits](https://github.com/mmadoliat/CompStat/commits/main) has one entry per lecture.
 
 The package is written in R only. No compiler is needed.
 
