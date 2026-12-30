@@ -1,7 +1,7 @@
 Package: CompStat
 Type: Package
 Title: Teaching Implementations for a Course in Computational Statistics
-Version: 0.0.18
+Version: 0.0.19
 Date: 2026-12-30
 Authors@R: person("Mehdi", "Maadooliat", role = c("aut", "cre"),
     email = "mehdi.maadooliat@marquette.edu")
@@ -28,6 +28,7 @@ Suggests:
     ggplot2,
     shiny,
     testthat (>= 3.0.0)
+LazyData: true
 Config/testthat/edition: 3
 Roxygen: list(markdown = TRUE)
 Config/roxygen2/version: 8.1.2

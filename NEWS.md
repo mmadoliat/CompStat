@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.19
+
+* Lecture 19, Developing an R Package: data sets `law`, `patch`, and `iron`; the tests in `tests/testthat/`.
+
 ## CompStat 0.0.18
 
 * Lecture 18, Object Oriented Programming in R: `knnreg()` with `print()`, `summary()`, `predict()`, and `plot()` methods.
