@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.21
+
+* Lecture 21, Density Estimation: `hist_bins()`, `kde()`, `bw_lcv()`.
+
 ## CompStat 0.0.20
 
 * Lecture 20, Jackknife and Jackknife-after-Bootstrap: `jackknife()`, `jack_after_boot()`, `boot_lm()`.
