@@ -27,6 +27,7 @@ The package is written in R only. No compiler is needed.
 | 4 | Linear Regression | `ols()`, `vif()`, `knn_reg()` |
 | 5 | Regularization in Regression | `soft_threshold()`, `ridge()`, `lasso_cd()`, `cv_lambda()` |
 | 6 | Methods of Generating Random Vars. | `r_inverse()`, `r_discrete()`, `r_logarithmic()`, `accept_reject()` |
+| 7 | More on Generating RV's | `r_norm_mix()`, `r_mvn()`, `r_sphere()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 

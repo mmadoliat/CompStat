@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.7
+
+* Lecture 7, More on Generating RV's: `r_norm_mix()`, `r_mvn()`, `r_sphere()`.
+
 ## CompStat 0.0.6
 
 * Lecture 6, Methods of Generating Random Vars.: `r_inverse()`, `r_discrete()`, `r_logarithmic()`, `accept_reject()`.
