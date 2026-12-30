@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.6
+
+* Lecture 6, Methods of Generating Random Vars.: `r_inverse()`, `r_discrete()`, `r_logarithmic()`, `accept_reject()`.
+
 ## CompStat 0.0.5
 
 * Lecture 5, Regularization in Regression: `soft_threshold()`, `ridge()`, `lasso_cd()`, `cv_lambda()`.
