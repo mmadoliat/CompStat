@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.14
+
+* Lecture 14, Monte Carlo Methods in Inference: `mc_mse()`, `mc_coverage()`.
+
 ## CompStat 0.0.13
 
 * Lecture 13, Importance Sampling and Var. Red.: `mc_importance()`, `mc_stratified()`.
