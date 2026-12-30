@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.22
+
+* Lecture 22, Numerical Methods in R: `log_sum_exp()`, `num_deriv()`, `var_online()`.
+
 ## CompStat 0.0.21
 
 * Lecture 21, Density Estimation: `hist_bins()`, `kde()`, `bw_lcv()`.

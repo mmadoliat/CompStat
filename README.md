@@ -42,6 +42,7 @@ The package is written in R only. No compiler is needed.
 | 19 | Developing an R Package | data sets `law`, `patch`, and `iron`; the tests in `tests/testthat/` |
 | 20 | Jackknife and Jackknife-after-Bootstrap | `jackknife()`, `jack_after_boot()`, `boot_lm()` |
 | 21 | Density Estimation | `hist_bins()`, `kde()`, `bw_lcv()` |
+| 22 | Numerical Methods in R | `log_sum_exp()`, `num_deriv()`, `var_online()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 

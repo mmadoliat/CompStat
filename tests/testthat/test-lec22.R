@@ -1,0 +1,31 @@
+test_that("log_sum_exp agrees with the naive formula where that works", {
+  x <- c(-1, 0.5, 2)
+  expect_equal(log_sum_exp(x), log(sum(exp(x))))
+  expect_equal(log_sum_exp(x - 5000), log_sum_exp(x) - 5000)
+  expect_equal(log_sum_exp(x + 5000), log_sum_exp(x) + 5000)
+  expect_equal(log_sum_exp(c(-Inf, 0)), 0)
+  expect_identical(log_sum_exp(c(-Inf, -Inf)), -Inf)
+  a <- c(-1000, -1001, -1003)
+  expect_equal(sum(exp(a - log_sum_exp(a))), 1)
+  expect_error(log_sum_exp(numeric(0)), "empty")
+})
+
+test_that("num_deriv is accurate and central beats forward", {
+  x <- c(0.5, 1, 2)
+  exact <- -x * dnorm(x)
+  expect_lt(max(abs(num_deriv(dnorm, x) - exact)), 1e-9)
+  expect_lt(max(abs(num_deriv(dnorm, x, method = "forward") - exact)), 1e-7)
+  expect_equal(num_deriv(function(x) x^2, 3, h = 0.1, method = "forward"), 6.1)
+  expect_equal(num_deriv(function(x) x^2, 3, h = 0.1), 6)
+  expect_error(num_deriv(sin, 1, h = 1e-20), "too small")
+})
+
+test_that("var_online is right where the shortcut formula fails", {
+  y <- c(4, 7, 13, 16)
+  expect_equal(var_online(y), 30)
+  expect_equal(var_online(1e9 + y), 30)
+  set.seed(1); z <- rnorm(200)
+  expect_equal(var_online(z), var(z))
+  expect_equal(var_online(rep(0.1, 10)), 0)
+  expect_true(is.na(var_online(5)))
+})
