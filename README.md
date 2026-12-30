@@ -46,6 +46,7 @@ The package is written in R only. No compiler is needed.
 | 23 | More on Numerical Methods | `bisection()`, `trapezoid()`, `simpson()` |
 | 24 | Optimization in R | `golden_section()`, `newton_opt()`, `grad_descent()` |
 | 25 | Expectation-Maximization Algorithm | `em_normal_mix()`, `em_linkage()` |
+| 26 | Programming Topics | `time_exprs()`, `sim_replicate()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 

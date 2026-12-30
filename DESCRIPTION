@@ -1,7 +1,7 @@
 Package: CompStat
 Type: Package
 Title: Teaching Implementations for a Course in Computational Statistics
-Version: 0.0.25
+Version: 0.0.26
 Date: 2026-12-30
 Authors@R: person("Mehdi", "Maadooliat", role = c("aut", "cre"),
     email = "mehdi.maadooliat@marquette.edu")
@@ -21,6 +21,7 @@ Depends:
     R (>= 4.1)
 Imports:
     graphics,
+    parallel,
     stats,
     utils
 Suggests:

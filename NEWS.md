@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.26
+
+* Lecture 26, Programming Topics: `time_exprs()`, `sim_replicate()`.
+
 ## CompStat 0.0.25
 
 * Lecture 25, Expectation-Maximization Algorithm: `em_normal_mix()`, `em_linkage()`.
