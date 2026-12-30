@@ -48,6 +48,7 @@ The package is written in R only. No compiler is needed.
 | 25 | Expectation-Maximization Algorithm | `em_normal_mix()`, `em_linkage()` |
 | 26 | Programming Topics | `time_exprs()`, `sim_replicate()` |
 | 27 | Deep Learning in R <br> Neural Network Fundamentals | `nn_fit()`, `nn_predict()` |
+| 28 | Fully Connected Networks (FCN) | `one_hot()`, `softmax()`, `cross_entropy()`, `confusion()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 

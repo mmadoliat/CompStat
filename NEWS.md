@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.28
+
+* Lecture 28, Fully Connected Networks (FCN): `one_hot()`, `softmax()`, `cross_entropy()`, `confusion()`.
+
 ## CompStat 0.0.27
 
 * Lecture 27, Deep Learning in R <br> Neural Network Fundamentals: `nn_fit()`, `nn_predict()`.
