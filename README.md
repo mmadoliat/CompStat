@@ -33,6 +33,7 @@ The package is written in R only. No compiler is needed.
 | 10 | Visualization | `andrews_curve()`, `plot_andrews()`, `pca_svd()` |
 | 11 | Monte Carlo Integration | `mc_integrate()` |
 | 12 | Variance Reduction | `mc_antithetic()`, `mc_control()` |
+| 13 | Importance Sampling and Var. Red. | `mc_importance()`, `mc_stratified()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 
