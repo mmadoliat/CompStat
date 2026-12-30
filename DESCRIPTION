@@ -1,7 +1,7 @@
 Package: CompStat
 Type: Package
 Title: Teaching Implementations for a Course in Computational Statistics
-Version: 0.0.1
+Version: 0.0.2
 Date: 2026-12-30
 Authors@R: person("Mehdi", "Maadooliat", role = c("aut", "cre"),
     email = "mehdi.maadooliat@marquette.edu")
@@ -19,6 +19,8 @@ BugReports: https://github.com/mmadoliat/CompStat/issues
 Encoding: UTF-8
 Depends:
     R (>= 4.1)
+Imports:
+    stats
 Suggests:
     testthat (>= 3.0.0)
 Config/testthat/edition: 3
