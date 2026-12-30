@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.27
+
+* Lecture 27, Deep Learning in R <br> Neural Network Fundamentals: `nn_fit()`, `nn_predict()`.
+
 ## CompStat 0.0.26
 
 * Lecture 26, Programming Topics: `time_exprs()`, `sim_replicate()`.
