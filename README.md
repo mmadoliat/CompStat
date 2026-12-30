@@ -38,6 +38,7 @@ The package is written in R only. No compiler is needed.
 | 15 | More on Monte Carlo Methods <br> Hypothesis Testing and Power | `mc_power()`, `count_five()` |
 | 16 | Bootstrap | `boot_se()`, `boot_ci()`, `loocv()` |
 | 17 | Developing an Interactive Shiny App | `run_app("geyser")`, `run_app("knn-explorer")` |
+| 18 | Object Oriented Programming in R | `knnreg()` with `print()`, `summary()`, `predict()`, and `plot()` methods |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 
