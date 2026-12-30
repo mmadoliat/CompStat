@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.25
+
+* Lecture 25, Expectation-Maximization Algorithm: `em_normal_mix()`, `em_linkage()`.
+
 ## CompStat 0.0.24
 
 * Lecture 24, Optimization in R: `golden_section()`, `newton_opt()`, `grad_descent()`.
