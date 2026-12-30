@@ -1,0 +1,26 @@
+Package: CompStat
+Type: Package
+Title: Teaching Implementations for a Course in Computational Statistics
+Version: 0.0.1
+Date: 2026-12-30
+Authors@R: person("Mehdi", "Maadooliat", role = c("aut", "cre"),
+    email = "mehdi.maadooliat@marquette.edu")
+Description: Teaching implementations of the methods covered in MATH 4750 /
+    MSSC 5750 (Computational Statistics) at Marquette University: random
+    variate generation, Monte Carlo integration and variance reduction, Monte
+    Carlo inference, bootstrap and jackknife, regression and shrinkage,
+    clustering, density estimation, numerical methods, optimization, the EM
+    algorithm, and small neural networks. Every function belongs to one lecture
+    and favors clarity over speed.
+License: GPL (>= 2)
+URL: https://github.com/mmadoliat/CompStat,
+    https://mmadoliat.github.io/compstat-s27/
+BugReports: https://github.com/mmadoliat/CompStat/issues
+Encoding: UTF-8
+Depends:
+    R (>= 4.1)
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2

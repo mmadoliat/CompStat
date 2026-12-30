@@ -1,0 +1,30 @@
+# CompStat
+
+<!-- badges: start -->
+[![R-CMD-check](https://github.com/mmadoliat/CompStat/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/mmadoliat/CompStat/actions/workflows/R-CMD-check.yaml)
+<!-- badges: end -->
+
+Teaching implementations of the methods in [MATH 4750 / MSSC 5750 Computational Statistics](https://mmadoliat.github.io/compstat-s27/) at Marquette University, Spring 2027. Version 0.0.*N* contains everything up to Lecture *N*.
+
+## Installation
+
+```r
+# install.packages("remotes")
+remotes::install_github("mmadoliat/CompStat@main")
+```
+
+The package is on the branch `main`. The branch `master` of this repository is a different thing: it contains R code that accompanies the textbook, *Statistical Computing with R* by Maria Rizzo. For the package as it was after a certain lecture, install a tag, for example `mmadoliat/CompStat@v0.0.16`.
+
+The package is written in R only. No compiler is needed.
+
+## Functions
+
+| Lecture | Topic | Functions |
+|:-:|:--|:--|
+| 1 | Introduction to Statistical Computing | `mc_prob()` |
+
+The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
+
+## Contributing
+
+Students of the course are welcome to improve the package through pull requests to `main`: a clearer error message, a missing test, a better example, or a faster implementation. Please run `devtools::document()`, `devtools::test()`, and `devtools::check()` first, and add a line to `NEWS.md`.
