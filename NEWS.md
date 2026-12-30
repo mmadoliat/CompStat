@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.4
+
+* Lecture 4, Linear Regression: `ols()`, `vif()`, `knn_reg()`.
+
 ## CompStat 0.0.3
 
 * Lecture 3, Methods of Estimation: `gamma_mom()`, `gamma_mle()`, `binom_bayes()`.
