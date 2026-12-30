@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.9
+
+* Lecture 9, Hierarchical Clustering: `hclust_simple()`, `ch_index()`.
+
 ## CompStat 0.0.8
 
 * Lecture 8, K-means Clustering: `wcss()`, `kmeans_lloyd()`.

@@ -2,9 +2,11 @@
 
 export(accept_reject)
 export(binom_bayes)
+export(ch_index)
 export(cv_lambda)
 export(gamma_mle)
 export(gamma_mom)
+export(hclust_simple)
 export(kmeans_lloyd)
 export(knn_reg)
 export(lasso_cd)
