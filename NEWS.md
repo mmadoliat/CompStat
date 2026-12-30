@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.8
+
+* Lecture 8, K-means Clustering: `wcss()`, `kmeans_lloyd()`.
+
 ## CompStat 0.0.7
 
 * Lecture 7, More on Generating RV's: `r_norm_mix()`, `r_mvn()`, `r_sphere()`.
