@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.29
+
+* Lecture 29, Convolutional Neural Nets (CNN): `conv_size()`, `conv2d()`, `max_pool()`.
+
 ## CompStat 0.0.28
 
 * Lecture 28, Fully Connected Networks (FCN): `one_hot()`, `softmax()`, `cross_entropy()`, `confusion()`.

@@ -49,6 +49,7 @@ The package is written in R only. No compiler is needed.
 | 26 | Programming Topics | `time_exprs()`, `sim_replicate()` |
 | 27 | Deep Learning in R <br> Neural Network Fundamentals | `nn_fit()`, `nn_predict()` |
 | 28 | Fully Connected Networks (FCN) | `one_hot()`, `softmax()`, `cross_entropy()`, `confusion()` |
+| 29 | Convolutional Neural Nets (CNN) | `conv_size()`, `conv2d()`, `max_pool()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 
