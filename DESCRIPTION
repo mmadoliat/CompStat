@@ -26,7 +26,10 @@ Imports:
     utils
 Suggests:
     boot,
+    FNN,
     ggplot2,
+    glmnet,
+    MASS,
     shiny,
     testthat (>= 3.0.0)
 LazyData: true
