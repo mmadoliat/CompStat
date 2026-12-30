@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.23
+
+* Lecture 23, More on Numerical Methods: `bisection()`, `trapezoid()`, `simpson()`.
+
 ## CompStat 0.0.22
 
 * Lecture 22, Numerical Methods in R: `log_sum_exp()`, `num_deriv()`, `var_online()`.
