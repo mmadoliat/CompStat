@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.12
+
+* Lecture 12, Variance Reduction: `mc_antithetic()`, `mc_control()`.
+
 ## CompStat 0.0.11
 
 * Lecture 11, Monte Carlo Integration: `mc_integrate()`.
