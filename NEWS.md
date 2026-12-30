@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.24
+
+* Lecture 24, Optimization in R: `golden_section()`, `newton_opt()`, `grad_descent()`.
+
 ## CompStat 0.0.23
 
 * Lecture 23, More on Numerical Methods: `bisection()`, `trapezoid()`, `simpson()`.

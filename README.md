@@ -44,6 +44,7 @@ The package is written in R only. No compiler is needed.
 | 21 | Density Estimation | `hist_bins()`, `kde()`, `bw_lcv()` |
 | 22 | Numerical Methods in R | `log_sum_exp()`, `num_deriv()`, `var_online()` |
 | 23 | More on Numerical Methods | `bisection()`, `trapezoid()`, `simpson()` |
+| 24 | Optimization in R | `golden_section()`, `newton_opt()`, `grad_descent()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 
