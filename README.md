@@ -25,6 +25,7 @@ The package is written in R only. No compiler is needed.
 | 2 | Probability and Statistics Review | `mc_summary()`, `markov_chain()`, `stationary()` |
 | 3 | Methods of Estimation | `gamma_mom()`, `gamma_mle()`, `binom_bayes()` |
 | 4 | Linear Regression | `ols()`, `vif()`, `knn_reg()` |
+| 5 | Regularization in Regression | `soft_threshold()`, `ridge()`, `lasso_cd()`, `cv_lambda()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 

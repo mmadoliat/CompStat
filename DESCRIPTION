@@ -1,7 +1,7 @@
 Package: CompStat
 Type: Package
 Title: Teaching Implementations for a Course in Computational Statistics
-Version: 0.0.4
+Version: 0.0.5
 Date: 2026-12-30
 Authors@R: person("Mehdi", "Maadooliat", role = c("aut", "cre"),
     email = "mehdi.maadooliat@marquette.edu")
