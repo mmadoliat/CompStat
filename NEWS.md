@@ -2,6 +2,10 @@
 
 Version 0.0.*N* contains everything up to Lecture *N*.
 
+## CompStat 0.0.3
+
+* Lecture 3, Methods of Estimation: `gamma_mom()`, `gamma_mle()`, `binom_bayes()`.
+
 ## CompStat 0.0.2
 
 * Lecture 2, Probability and Statistics Review: `mc_summary()`, `markov_chain()`, `stationary()`.

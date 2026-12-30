@@ -23,6 +23,7 @@ The package is written in R only. No compiler is needed.
 |:-:|:--|:--|
 | 1 | Introduction to Statistical Computing | `mc_prob()` |
 | 2 | Probability and Statistics Review | `mc_summary()`, `markov_chain()`, `stationary()` |
+| 3 | Methods of Estimation | `gamma_mom()`, `gamma_mle()`, `binom_bayes()` |
 
 The code favors clarity over speed. For real work, use the established packages; to learn how the methods work, read `R/` (one file per lecture) and `tests/`.
 
